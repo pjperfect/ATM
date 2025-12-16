@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bank Project</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+
+    <!-- Main Menu -->
+    <div id="mainMenu" class="menu active">
+      <h2>Main Menu</h2>
+      <button onclick="showCreateAccountForm()">Create Account</button>
+      <button onclick="showLoginForm()">Login</button>
+    </div>
+
+    <!-- Account Menu (shown after login) -->
+    <div id="accountMenu" class="menu">
+      <h2>Account Menu</h2>
+      <p id="accountName"></p>
+      <button onclick="showDeposit()">Deposit</button>
+      <button onclick="showWithdraw()">Withdraw</button>
+      <button onclick="showBalance()">Check Balance</button>
+      <button onclick="showTransactions()">View Transactions</button>
+      <button onclick="logout()">Logout</button>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
